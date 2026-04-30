@@ -18,8 +18,8 @@ You can quickly switch between algorithms using the **Navigation Bar** at the to
 ### Algorithm Gallery
 
 | Dijkstra | Bellman-Ford | Floyd-Warshall |
-| :---: | :---: | :---: |
-| ![Dijkstra](imgs/dijkstra.png) | ![Bellman-Ford](imgs/bellman.png) | ![Floyd-Warshall](imgs/floyd.png) |
+|----------|--------------|----------------|
+| [![Dijkstra](imgs/dijkstra.png)](https://rerishabh.github.io/SmartPath-Visualizer/) | [![Bellman-Ford](imgs/bellman.png)](https://rerishabh.github.io/SmartPath-Visualizer/bellman.html) | [![Floyd-Warshall](imgs/floyd.png)](https://rerishabh.github.io/SmartPath-Visualizer/floyd-warshall.html) |
 
 ---
 
