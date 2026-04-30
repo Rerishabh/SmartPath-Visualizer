@@ -33,6 +33,18 @@ You can quickly switch between algorithms using the **Navigation Bar** at the to
 - **Real-time Visualization**: Watch the algorithm explore nodes and backtrack to find the optimal path.
 - **Premium UI**: Sleek, modern design with smooth animations and responsive controls.
 
+---
+
+## 📊 Algorithm Comparison
+
+| Algorithm        | Type                | Time Complexity | Handles Negative Weights |
+|----------------|---------------------|----------------|--------------------------|
+| Dijkstra        | Greedy              | O(V²) / O(E log V) | ❌ No |
+| Bellman-Ford    | Dynamic Programming | O(VE)          | ✅ Yes |
+| Floyd-Warshall  | Dynamic Programming | O(V³)          | ✅ Yes |
+
+---
+
 ## 🛠️ Technology Stack
 
 - **Core**: HTML5, Vanilla JavaScript (ES6+)
