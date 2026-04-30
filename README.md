@@ -1,5 +1,10 @@
 # SmartPath Visualizer 🚀
 
+🌍 **Live Demo:** [Click here to try it](https://rerishabh.github.io/SmartPath-Visualizer/)
+
+
+
+
 A modern, interactive web application for visualizing graph pathfinding algorithms. This tool allows users to see how different algorithms explore a grid to find the shortest path between two points in real-time.
 ### 🧭 How to Navigate
 You can quickly switch between algorithms using the **Navigation Bar** at the top of the application. There is no central dashboard—the app starts directly with Dijkstra's algorithm for an immediate pathfinding experience.
