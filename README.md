@@ -55,16 +55,18 @@ You can quickly switch between algorithms using the **Navigation Bar** at the to
 
 ## 📂 Project Structure
 
+```
 SmartPath-Visualizer/
 │── Algorithms/
-│── tables/
 │── imgs/
+│── tables/
 │── index.html
 │── bellman.html
 │── floyd-warshall.html
+│── table.css
 │── README.md
+```
 
----
 
 ## 🚀 Getting Started
 
