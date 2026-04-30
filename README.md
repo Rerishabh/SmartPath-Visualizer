@@ -51,6 +51,21 @@ You can quickly switch between algorithms using the **Navigation Bar** at the to
 - **Styling**: Vanilla CSS3 with custom animations
 - **Icons**: Custom image assets for walls and weights
 
+---
+
+## 📂 Project Structure
+
+SmartPath-Visualizer/
+│── Algorithms/
+│── tables/
+│── imgs/
+│── index.html
+│── bellman.html
+│── floyd-warshall.html
+│── README.md
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
