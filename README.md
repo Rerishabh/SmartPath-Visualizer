@@ -3,6 +3,8 @@
 🌍 **Live Demo:** [Click here to try it](https://rerishabh.github.io/SmartPath-Visualizer/)
 
 
+---
+
 
 
 A modern, interactive web application for visualizing graph pathfinding algorithms. This tool allows users to see how different algorithms explore a grid to find the shortest path between two points in real-time.
